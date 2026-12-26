@@ -94,7 +94,8 @@ python3 -m http.server 8000      # then open http://localhost:8000
 node --test tests/*.test.cjs
 ```
 
-GitHub Pages serves the root of `main`: a push is a release.
+GitHub Pages builds the live site from the branch `improve/night-sanctuary`, so a release is
+`git push origin main main:improve/night-sanctuary`.
 
 - `tests/audio-core.test.cjs`: chunks rejoin sample for sample, fades add up, events, timer.
 - `tests/player.test.cjs`: whole nights in seconds with pretend audio elements, including late

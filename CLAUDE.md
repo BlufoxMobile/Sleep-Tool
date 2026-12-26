@@ -6,7 +6,9 @@ Used at night, on a phone, screen locked. Six field recordings, presets, timer, 
 ## Run, test, release
 - `python3 -m http.server 8000`, open http://localhost:8000. No build step, no dependencies.
 - `node --test tests/*.test.cjs` before every push.
-- GitHub Pages serves the root of `main`: **a push is a release.** Then open the live page and check it.
+- The live site is built from the branch **`improve/night-sanctuary`**, not `main` (pushing only `main`
+  changes nothing live). Keep both the same. To release:
+  `git push origin main main:improve/night-sanctuary`, then open the live page and check it.
 - Bump `?v=N` on every file in `index.html` **and** the cache name in `sw.js` together (a test checks).
 
 ## Key files
