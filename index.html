@@ -4,12 +4,12 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#000000"><meta name="color-scheme" content="dark">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
-<meta name="description" content="Rain and thunder field recordings for falling asleep, with a sleep timer. No accounts, no tracking.">
+<meta name="description" content="Real recordings of rain, thunder, wind, surf and harbor water for falling asleep, with a sleep timer. No accounts, no tracking.">
 <title>Night Sounds</title>
 <link rel="icon" href="assets/night-sounds-icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/night-sounds-icon-180.png">
-<link rel="stylesheet" href="styles.css?v=3"><link rel="stylesheet" href="breathe.css?v=3">
-<script src="audio-core.js?v=3" defer></script><script src="app.js?v=3" defer></script><script src="breathe.js?v=3" defer></script><script src="starfield.js?v=3" defer></script><script src="sleep-screen.js?v=3" defer></script>
+<link rel="stylesheet" href="styles.css?v=4"><link rel="stylesheet" href="breathe.css?v=4">
+<script src="audio-core.js?v=4" defer></script><script src="player.js?v=4" defer></script><script src="app.js?v=4" defer></script><script src="breathe.js?v=4" defer></script><script src="starfield.js?v=4" defer></script><script src="sleep-screen.js?v=4" defer></script>
 </head>
 <body>
 <a class="skip" href="#library">Skip to sounds</a>
@@ -23,7 +23,7 @@
 <div id="calm-now-root"></div>
 <div class="workspace">
 <section id="library" class="library" aria-labelledby="library-heading">
-<div class="library-heading"><h2 id="library-heading">Sounds</h2><span id="selected-count" class="count">1 selected</span></div>
+<div class="library-heading"><h2 id="library-heading">Sounds</h2><span id="selected-count" class="count">1 on</span></div>
 <div id="sounds" class="sound-list"></div>
 <div class="presets"><h2 id="scenes-heading" class="small-heading">Presets</h2><div id="scenes" class="scenes" role="group" aria-labelledby="scenes-heading"></div></div>
 </section>
@@ -31,7 +31,7 @@
 <div class="transport"><button id="play" class="play-button" type="button">Play <span aria-hidden="true">&#9654;&#xFE0E;</span></button><button id="stop" class="pill-button stop-button" type="button" disabled>Stop</button></div>
 <p id="status" role="status" aria-live="polite">Ready.</p>
 <div class="field"><div class="field-head"><label for="master">Volume</label><output id="master-value" for="master">55%</output></div><input id="master" type="range" min="0" max="100" value="55"></div>
-<div class="field"><div class="field-head"><label for="timer">Sleep timer</label><span id="timer-info">Off</span></div><select id="timer"><option value="0">Off, play all night</option><option value="15">15 minutes</option><option value="30">30 minutes</option><option value="60">1 hour</option><option value="120">2 hours</option></select><p class="hint">Sound fades out over the last minute.</p></div>
+<div class="field"><div class="field-head"><label for="timer">Sleep timer</label><span id="timer-info">Off</span></div><select id="timer"></select><p id="timer-hint" class="hint"></p></div>
 <div class="save-row"><button id="save" class="text-button" type="button">Save mix</button><button id="restore" class="text-button" type="button" hidden>Load saved mix</button></div>
 <p class="playback-note">Keep this tab open. Once it’s playing you can lock your phone. The screen goes dark on its own after 10 seconds.</p>
 </aside>
@@ -41,6 +41,6 @@
 </main>
 <footer><span>No accounts. No tracking.</span><button id="about-open" class="text-button" type="button">About the recordings</button></footer>
 </div>
-<dialog id="about-dialog" aria-labelledby="about-heading"><button class="dialog-close" type="button" aria-label="Close">×</button><h2 id="about-heading">About the recordings</h2><p>These are field recordings, not synthesized sound. They keep their original pitch and timing. Each one is a six-and-a-half-minute loop whose end runs into its start at the same level and tone, so you can’t hear it restart. Passing cars, engine hum and the loudest thunderclaps were left out or softened.</p><p>Each sound loads only when you turn it on, and the mix plays from your phone’s memory.</p><p>Phones can still interrupt audio for calls, low-power mode or a closed tab. Try an overnight session once before you rely on it. A sleep timer can finish a little late if the browser pauses the page.</p><a href="CREDITS.md" target="_blank" rel="noopener">Recording sources and credits</a></dialog>
-<audio id="player" playsinline preload="auto" loop></audio>
+<dialog id="about-dialog" aria-labelledby="about-heading"><button class="dialog-close" type="button" aria-label="Close">×</button><h2 id="about-heading">About the recordings</h2><p>Every sound here was recorded outdoors by someone who went there to listen: a tent in the rain, a forest at night, an empty beach in the evening, small water under a jetty. Nothing is synthesized, and pitch and speed are never changed.</p><p>Nothing loops. Each few minutes the app lays out the next stretch from a different part of the recording and fades it in under the last one. Thunder, footsteps, gusts, creaks and gulls are separate recordings, dropped in at new times all night.</p><p>The first time you play a sound it downloads 13 to 21 MB, so use Wi-Fi. After that it stays on this device and works without a connection.</p><p>Phones can still interrupt audio for calls, low-power mode or a closed tab. Try an overnight session once before you rely on it.</p><a href="CREDITS.md" target="_blank" rel="noopener">Recording sources and credits</a></dialog>
+<audio id="player" playsinline preload="auto"></audio><audio id="player-b" playsinline preload="auto"></audio>
 </body></html>

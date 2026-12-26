@@ -40,7 +40,7 @@
   --fs-base:1rem;         /* 16 */
   --fs-md:1.3125rem;      /* 21 */
   --fs-lg:1.5rem;         /* 24 */
-  --fs-xl:clamp(2.25rem,1.2rem + 4.3vw,4.5rem);    /* 36 → 72 sound names */
+  --fs-xl:clamp(1.875rem,1.05rem + 3.4vw,3.5rem);   /* 30 → 56 sound names */
   /* Space and shape */
   --gutter:20px;
   --radius:14px;
@@ -88,18 +88,28 @@ main{padding-bottom:24px}
 .library-heading h2,.small-heading{font:600 var(--fs-base)/1.3 var(--sans);letter-spacing:normal;color:var(--muted)}
 .count{font-size:var(--fs-sm);color:var(--muted);font-variant-numeric:tabular-nums}
 .sound-list{border-top:1px solid var(--line)}
-.sound-card{padding:18px 0 6px;border-bottom:1px solid var(--line)}
+.sound-card{padding:13px 0;border-bottom:1px solid var(--line)}
+.sound-card.selected{padding:16px 0 10px}
 .sound-toggle{display:grid;grid-template-columns:22px minmax(0,1fr);column-gap:14px;align-items:center;width:100%;padding:4px 0;border:0;border-radius:10px;background:none;text-align:left;color:var(--faint)}
 .sound-top{display:contents}
 .sound-top svg{display:none}
 .selection-mark{grid-column:1;grid-row:1;width:14px;height:14px;justify-self:center;border-radius:50%;border:1.5px solid var(--line-strong);font-size:0;line-height:0;transition:background-color .3s,border-color .3s,box-shadow .3s}
 .sound-name{grid-column:2;grid-row:1;font:700 var(--fs-xl)/1.05 var(--display);letter-spacing:-.03em;transition:color .3s}
-.sound-detail{grid-column:2;margin-top:6px;font-size:var(--fs-sm);color:var(--muted)}
+.sound-detail{grid-column:2;margin-top:4px;font-size:var(--fs-sm);color:var(--muted)}
 .sound-card:not(.selected) .sound-name{color:transparent;-webkit-text-stroke:1px var(--muted)}
 .sound-card:not(.selected) .sound-toggle:hover .sound-name{-webkit-text-stroke-color:var(--text)}
 .sound-card.selected .sound-toggle{color:var(--text)}
 .sound-card.selected .selection-mark{background:var(--accent);border-color:var(--accent);box-shadow:0 0 0 4px var(--glow-soft),0 0 14px var(--glow)}
 .level-row{display:grid;grid-template-columns:minmax(0,1fr) 3.25rem;align-items:center;gap:12px;margin-left:36px}
+/* How often thunder, steps, gusts, creaks and gulls come by: only on the sounds that have them */
+.extra{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:2px 0 6px 36px}
+.extra-label{font-size:var(--fs-sm);color:var(--muted)}
+.extra-options{display:flex;flex:none;border:1px solid var(--line-strong);border-radius:var(--pill)}
+.extra-options label{position:relative;display:block;cursor:pointer}
+.extra-options input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.extra-options span{display:flex;align-items:center;justify-content:center;min-width:58px;min-height:44px;padding:0 12px;border-radius:var(--pill);font-size:var(--fs-sm);font-weight:600;color:var(--muted)}
+.extra-options input:checked+span{background:var(--accent-fill);color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.extra-options input:focus-visible+span{outline:2px solid var(--accent);outline-offset:3px}
 .level-row output,.field-head output{font-size:var(--fs-sm);color:var(--muted);text-align:right;font-variant-numeric:tabular-nums}
 .sound-card:not(.selected) input[type=range]::-webkit-slider-thumb{background:var(--faint);box-shadow:0 0 0 1px var(--faint)}
 .sound-card:not(.selected) input[type=range]::-moz-range-thumb{background:var(--faint);box-shadow:0 0 0 1px var(--faint)}
@@ -173,11 +183,14 @@ dialog{color:var(--text)}
   .transport{position:static;flex-direction:column;gap:12px;padding:0;background:none}
   .transport .stop-button,.transport .stop-button:disabled{display:block;width:100%;min-height:var(--tap)}
   .play-button{min-height:72px}
-  .sound-card{padding:26px 0 10px}
-  .level-row{max-width:520px}
+  .sound-card{padding:20px 0}
+  .sound-card.selected{padding:24px 0 16px}
+  .level-row,.extra{max-width:520px}
   .scenes{gap:10px}
   .scene{padding:12px 16px}
   .scene small{font-size:var(--fs-sm)}
 }
+
+@media (max-width:359px){.extra{flex-wrap:wrap;gap:4px 12px}}
 
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

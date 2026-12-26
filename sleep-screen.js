@@ -4,7 +4,7 @@
    Stop button stay, all very dim. Tap anywhere (or press a key) to wake.
 
    Self-contained: needs only <script src="sleep-screen.js" defer>. It reads the
-   page (selected sounds, active scene, #timer-info), listens to #player events,
+   page (selected sounds, active scene, #timer-info), follows <body class="playing">,
    and clicks #stop. Any element with id="sleep-now" or [data-sleep-screen]
    turns the sleep screen on by hand. It dispatches a "sleepscreen" event on
    document ({detail:{active}}) and sets .sleep-screen-on on <html> so other
@@ -16,7 +16,6 @@
   const IDLE_MS = 10000;
   const SHIFT_MS = 60000;   // nudge the dim text now and then (OLED burn-in)
   const root = document.documentElement;
-  const player = document.getElementById('player');
 
   const style = document.createElement('style');
   style.id = 'sleep-screen-style';
@@ -68,15 +67,14 @@
   const stopEl = screen.querySelector('.sleep-screen__stop');
 
   let active = false, idleTimer = 0, shiftTimer = 0, hideTimer = 0;
-  let pointerDown = false, bodyPlayingSeen = document.body.classList.contains('playing');
+  let pointerDown = false;
   let inerted = [];
 
   // ----- reading the page -------------------------------------------------
   function isPlaying() {
-    if (!player || player.paused || player.ended) return false;
-    // app.js marks <body class="playing"> once the real mix (not the silent
-    // unlock clip) is playing; trust it once we've seen it used.
-    return bodyPlayingSeen ? document.body.classList.contains('playing') : true;
+    // Two <audio> elements take turns (player.js), so either one may be paused
+    // while sound is on. app.js marks <body class="playing"> for as long as it is.
+    return document.body.classList.contains('playing');
   }
 
   function text(el) { return el ? el.textContent.replace(/\s+/g, ' ').trim() : ''; }
@@ -180,12 +178,7 @@
   }
 
   // ----- events -----------------------------------------------------------
-  if (player) ['playing', 'play', 'pause', 'ended', 'emptied', 'abort'].forEach(function (type) {
-    player.addEventListener(type, changed);
-  });
-
   new MutationObserver(function () {
-    if (document.body.classList.contains('playing')) bodyPlayingSeen = true;
     changed();
   }).observe(document.body, { attributes: true, attributeFilter: ['class'] });
 
@@ -213,7 +206,6 @@
     if (event.target.closest('.sleep-screen__stop')) {
       const stop = document.getElementById('stop');
       if (stop && !stop.disabled) stop.click();
-      else if (player) player.pause();
       render();
       return;
     }
