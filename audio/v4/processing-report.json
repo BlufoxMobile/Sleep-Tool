@@ -1,0 +1,1043 @@
+{
+ "sounds": {
+  "tentrain": {
+   "pieces": [
+    {
+     "item": "aporee_70996_82798",
+     "seconds": [
+      1.0,
+      190.5
+     ],
+     "left_right_fixed_db": -3.0,
+     "drift_before_db": [
+      -2.6,
+      8.0
+     ],
+     "gain_db": [
+      -5.8,
+      0.8
+     ]
+    },
+    {
+     "item": "aporee_70516_82220",
+     "seconds": [
+      1.0,
+      253.0
+     ],
+     "left_right_fixed_db": -0.1,
+     "drift_before_db": [
+      -4.0,
+      2.1
+     ],
+     "gain_db": [
+      -0.5,
+      1.9
+     ]
+    },
+    {
+     "item": "aporee_70996_82798",
+     "seconds": [
+      217.0,
+      445.0
+     ],
+     "left_right_fixed_db": -3.4,
+     "drift_before_db": [
+      -4.7,
+      1.7
+     ],
+     "gain_db": [
+      -0.3,
+      2.5
+     ]
+    }
+   ],
+   "joins_at_s": [
+    182.2,
+    420.2
+   ],
+   "spikes_softened": {
+    "frames_pct": 0.003,
+    "max_db": 1.4
+   },
+   "limiter_max_db": 11.3,
+   "peeps_and_calls_pct_of_time": null,
+   "name": "Rain on Tent",
+   "seconds": 600,
+   "lufs": -20.55,
+   "peak_dbfs": -3.0,
+   "codec_snr_db": 20.0,
+   "clips": {},
+   "bytes": 14804740
+  },
+  "rain": {
+   "pieces": [
+    {
+     "item": "aporee_47589_54069",
+     "seconds": [
+      12.0,
+      397.0
+     ],
+     "left_right_fixed_db": 0.8,
+     "drift_before_db": [
+      -1.9,
+      2.7
+     ],
+     "gain_db": [
+      -0.9,
+      0.4
+     ]
+    },
+    {
+     "item": "aporee_66409_76780",
+     "seconds": [
+      8.0,
+      230.5
+     ],
+     "left_right_fixed_db": 0.8,
+     "drift_before_db": [
+      -1.1,
+      2.6
+     ],
+     "gain_db": [
+      -0.8,
+      0.1
+     ]
+    }
+   ],
+   "joins_at_s": [
+    376.8
+   ],
+   "spikes_softened": {
+    "frames_pct": 0.102,
+    "max_db": 6.3
+   },
+   "limiter_max_db": 15.0,
+   "peeps_and_calls_pct_of_time": null,
+   "name": "Summer Rain",
+   "seconds": 570,
+   "lufs": -21.21,
+   "peak_dbfs": -3.0,
+   "codec_snr_db": 18.9,
+   "clips": {},
+   "bytes": 14064503
+  },
+  "thunder": {
+   "pieces": [
+    {
+     "item": "aporee_54335_62155",
+     "seconds": [
+      15.0,
+      335.0
+     ],
+     "left_right_fixed_db": -1.1,
+     "drift_before_db": [
+      -0.4,
+      0.3
+     ],
+     "gain_db": [
+      -0.0,
+      0.0
+     ]
+    },
+    {
+     "item": "aporee_54335_62155",
+     "seconds": [
+      930.0,
+      1196.0
+     ],
+     "left_right_fixed_db": -1.0,
+     "drift_before_db": [
+      -0.3,
+      0.3
+     ],
+     "gain_db": [
+      -0.0,
+      0.0
+     ]
+    }
+   ],
+   "joins_at_s": [
+    311.8
+   ],
+   "spikes_softened": {
+    "frames_pct": 0.006,
+    "max_db": 1.5
+   },
+   "limiter_max_db": 4.5,
+   "peeps_and_calls_pct_of_time": [
+    9.4,
+    5.6
+   ],
+   "name": "Distant Thunder",
+   "seconds": 540,
+   "lufs": -23.51,
+   "peak_dbfs": -3.0,
+   "codec_snr_db": 19.3,
+   "clips": {
+    "roll": [
+     {
+      "from": [
+       44.0,
+       78.0
+      ],
+      "s": 34.0,
+      "loudest_3s_lufs": -16.1
+     },
+     {
+      "from": [
+       98.9,
+       130.0
+      ],
+      "s": 31.1,
+      "loudest_3s_lufs": -16.0
+     },
+     {
+      "from": [
+       151.0,
+       190.0
+      ],
+      "s": 39.0,
+      "loudest_3s_lufs": -16.1
+     },
+     {
+      "from": [
+       200.2,
+       234.0
+      ],
+      "s": 33.8,
+      "loudest_3s_lufs": -16.0
+     },
+     {
+      "from": [
+       269.6,
+       308.0
+      ],
+      "s": 38.4,
+      "loudest_3s_lufs": -16.0
+     },
+     {
+      "from": [
+       369.5,
+       409.0
+      ],
+      "s": 39.5,
+      "loudest_3s_lufs": -16.1
+     },
+     {
+      "from": [
+       419.5,
+       461.0
+      ],
+      "s": 41.5,
+      "loudest_3s_lufs": -16.2
+     },
+     {
+      "from": [
+       481.0,
+       523.0
+      ],
+      "s": 42.0,
+      "loudest_3s_lufs": -16.0
+     },
+     {
+      "from": [
+       540.3,
+       574.0
+      ],
+      "s": 33.7,
+      "loudest_3s_lufs": -16.1
+     },
+     {
+      "from": [
+       613.0,
+       655.0
+      ],
+      "s": 42.0,
+      "loudest_3s_lufs": -16.0
+     },
+     {
+      "from": [
+       695.4,
+       737.0
+      ],
+      "s": 41.6,
+      "loudest_3s_lufs": -16.0
+     },
+     {
+      "from": [
+       797.0,
+       838.0
+      ],
+      "s": 41.0,
+      "loudest_3s_lufs": -16.1
+     },
+     {
+      "from": [
+       911.2,
+       950.0
+      ],
+      "s": 38.8,
+      "loudest_3s_lufs": -16.0
+     },
+     {
+      "from": [
+       1134.2,
+       1160.0
+      ],
+      "s": 25.8,
+      "loudest_3s_lufs": -16.0
+     },
+     {
+      "from": [
+       1236.0,
+       1278.0
+      ],
+      "s": 42.0,
+      "loudest_3s_lufs": -16.0
+     },
+     {
+      "from": [
+       1421.3,
+       1462.0
+      ],
+      "s": 40.7,
+      "loudest_3s_lufs": -16.0
+     },
+     {
+      "from": [
+       1563.0,
+       1604.0
+      ],
+      "s": 41.0,
+      "loudest_3s_lufs": -16.0
+     }
+    ]
+   },
+   "bytes": 19915998
+  },
+  "breeze": {
+   "pieces": [
+    {
+     "item": "aporee_69912_81409",
+     "seconds": [
+      46.0,
+      131.0
+     ],
+     "left_right_fixed_db": 0.3,
+     "drift_before_db": [
+      -4.0,
+      2.8
+     ],
+     "gain_db": [
+      -0.3,
+      0.8
+     ]
+    },
+    {
+     "item": "aporee_69912_81409",
+     "seconds": [
+      149.0,
+      225.0
+     ],
+     "left_right_fixed_db": 0.2,
+     "drift_before_db": [
+      -2.2,
+      3.9
+     ],
+     "gain_db": [
+      -0.7,
+      0.2
+     ]
+    },
+    {
+     "item": "aporee_53576_61231",
+     "seconds": [
+      168.0,
+      250.0
+     ],
+     "left_right_fixed_db": 4.4,
+     "drift_before_db": [
+      -4.8,
+      1.2
+     ],
+     "gain_db": [
+      -0.0,
+      1.3
+     ]
+    },
+    {
+     "item": "aporee_66227_76571",
+     "seconds": [
+      5.0,
+      116.0
+     ],
+     "left_right_fixed_db": -0.5,
+     "drift_before_db": [
+      -2.2,
+      7.4
+     ],
+     "gain_db": [
+      -3.3,
+      0.2
+     ]
+    },
+    {
+     "item": "aporee_64964_75029",
+     "seconds": [
+      2.0,
+      206.0
+     ],
+     "left_right_fixed_db": 0.9,
+     "drift_before_db": [
+      -6.5,
+      4.6
+     ],
+     "gain_db": [
+      -1.1,
+      2.5
+     ]
+    },
+    {
+     "item": "aporee_53576_61231",
+     "seconds": [
+      330.0,
+      470.0
+     ],
+     "left_right_fixed_db": 5.8,
+     "drift_before_db": [
+      -7.1,
+      4.6
+     ],
+     "gain_db": [
+      -1.2,
+      3.0
+     ]
+    },
+    {
+     "item": "aporee_59135_67863",
+     "seconds": [
+      40.0,
+      660.0
+     ],
+     "left_right_fixed_db": 0.1,
+     "drift_before_db": [
+      -3.3,
+      3.9
+     ],
+     "gain_db": [
+      -1.6,
+      1.1
+     ]
+    }
+   ],
+   "joins_at_s": [
+    76.8,
+    136.8,
+    202.8,
+    297.8,
+    485.8
+   ],
+   "spikes_softened": {
+    "frames_pct": 0.0,
+    "max_db": 0.0
+   },
+   "limiter_max_db": -0.0,
+   "peeps_and_calls_pct_of_time": [
+    2.6,
+    1.1
+   ],
+   "name": "Gentle Breeze",
+   "seconds": 600,
+   "lufs": -22.0,
+   "peak_dbfs": -3.89,
+   "codec_snr_db": 22.4,
+   "clips": {
+    "gust": [
+     {
+      "item": "aporee_69912_81409",
+      "from": [
+       42.0,
+       80.0
+      ],
+      "s": 38.0,
+      "loudest_3s_lufs": -21.0
+     },
+     {
+      "item": "aporee_69912_81409",
+      "from": [
+       98.0,
+       131.0
+      ],
+      "s": 33.0,
+      "loudest_3s_lufs": -21.0
+     },
+     {
+      "item": "aporee_69912_81409",
+      "from": [
+       157.0,
+       192.0
+      ],
+      "s": 35.0,
+      "loudest_3s_lufs": -21.0
+     },
+     {
+      "item": "aporee_53576_61231",
+      "from": [
+       176.0,
+       212.0
+      ],
+      "s": 36.0,
+      "loudest_3s_lufs": -21.0
+     },
+     {
+      "item": "aporee_53576_61231",
+      "from": [
+       212.0,
+       248.0
+      ],
+      "s": 36.0,
+      "loudest_3s_lufs": -21.0
+     },
+     {
+      "item": "aporee_53576_61231",
+      "from": [
+       372.0,
+       406.0
+      ],
+      "s": 34.0,
+      "loudest_3s_lufs": -21.0
+     },
+     {
+      "item": "aporee_53576_61231",
+      "from": [
+       428.0,
+       462.0
+      ],
+      "s": 34.0,
+      "loudest_3s_lufs": -21.0
+     },
+     {
+      "item": "aporee_45007_51137",
+      "from": [
+       80.0,
+       116.0
+      ],
+      "s": 36.0,
+      "loudest_3s_lufs": -21.0
+     },
+     {
+      "item": "aporee_45007_51137",
+      "from": [
+       122.0,
+       160.0
+      ],
+      "s": 38.0,
+      "loudest_3s_lufs": -21.0
+     },
+     {
+      "item": "aporee_64964_75029",
+      "from": [
+       164.0,
+       206.0
+      ],
+      "s": 42.0,
+      "loudest_3s_lufs": -21.0
+     }
+    ]
+   },
+   "bytes": 20676626
+  },
+  "beach": {
+   "pieces": [
+    {
+     "item": "aporee_63610_73220",
+     "seconds": [
+      700.0,
+      1066.0
+     ],
+     "left_right_fixed_db": 0.3,
+     "drift_before_db": [
+      -3.9,
+      2.8
+     ],
+     "gain_db": [
+      -0.8,
+      1.6
+     ]
+    },
+    {
+     "item": "aporee_70563_82274",
+     "seconds": [
+      3.0,
+      379.0
+     ],
+     "left_right_fixed_db": -1.3,
+     "drift_before_db": [
+      -3.4,
+      4.3
+     ],
+     "gain_db": [
+      -2.0,
+      1.2
+     ]
+    },
+    {
+     "item": "aporee_64627_74584",
+     "seconds": [
+      4.0,
+      342.0
+     ],
+     "left_right_fixed_db": 0.1,
+     "drift_before_db": [
+      -3.6,
+      1.7
+     ],
+     "gain_db": [
+      -0.4,
+      1.8
+     ]
+    },
+    {
+     "item": "aporee_64627_74584",
+     "seconds": [
+      296.0,
+      646.0
+     ],
+     "left_right_fixed_db": 0.1,
+     "drift_before_db": [
+      -2.7,
+      2.1
+     ],
+     "gain_db": [
+      -0.6,
+      1.1
+     ]
+    }
+   ],
+   "joins_at_s": [
+    358.8,
+    330.8
+   ],
+   "spikes_softened": {
+    "frames_pct": 0.0,
+    "max_db": 0.0
+   },
+   "limiter_max_db": 2.1,
+   "real_steps": {
+    "sand": 96,
+    "wading": 27
+   },
+   "name": "Beach Walk",
+   "seconds": 660,
+   "lufs": -21.0,
+   "peak_dbfs": -3.0,
+   "codec_snr_db": 20.6,
+   "clips": {
+    "walk": [
+     {
+      "steps": 32,
+      "wading": false,
+      "s": 26.6,
+      "loudest_3s_lufs": -27.3
+     },
+     {
+      "steps": 32,
+      "wading": false,
+      "s": 26.9,
+      "loudest_3s_lufs": -27.2
+     },
+     {
+      "steps": 27,
+      "wading": true,
+      "s": 25.9,
+      "loudest_3s_lufs": -26.5
+     },
+     {
+      "steps": 32,
+      "wading": false,
+      "s": 26.7,
+      "loudest_3s_lufs": -27.0
+     },
+     {
+      "steps": 32,
+      "wading": false,
+      "s": 27.0,
+      "loudest_3s_lufs": -26.8
+     },
+     {
+      "steps": 27,
+      "wading": true,
+      "s": 26.0,
+      "loudest_3s_lufs": -26.5
+     },
+     {
+      "steps": 32,
+      "wading": false,
+      "s": 26.6,
+      "loudest_3s_lufs": -26.5
+     },
+     {
+      "steps": 32,
+      "wading": false,
+      "s": 26.8,
+      "loudest_3s_lufs": -26.7
+     },
+     {
+      "steps": 27,
+      "wading": true,
+      "s": 25.9,
+      "loudest_3s_lufs": -26.5
+     }
+    ]
+   },
+   "bytes": 19205072
+  },
+  "dock": {
+   "pieces": [
+    {
+     "item": "aporee_63004_72471",
+     "seconds": [
+      46.0,
+      157.0
+     ],
+     "left_right_fixed_db": -3.7,
+     "drift_before_db": [
+      -0.8,
+      0.7
+     ],
+     "gain_db": [
+      -0.0,
+      0.0
+     ]
+    },
+    {
+     "item": "aporee_65316_75435",
+     "seconds": [
+      2.0,
+      118.5
+     ],
+     "left_right_fixed_db": -0.9,
+     "drift_before_db": [
+      -1.9,
+      6.8
+     ],
+     "gain_db": [
+      -4.2,
+      0.3
+     ]
+    },
+    {
+     "item": "aporee_49381_56285",
+     "seconds": [
+      1.0,
+      103.0
+     ],
+     "left_right_fixed_db": -2.1,
+     "drift_before_db": [
+      -1.8,
+      2.7
+     ],
+     "gain_db": [
+      -0.7,
+      0.2
+     ]
+    },
+    {
+     "item": "aporee_57171_65436",
+     "seconds": [
+      2.0,
+      101.0
+     ],
+     "left_right_fixed_db": 1.0,
+     "drift_before_db": [
+      -3.2,
+      1.4
+     ],
+     "gain_db": [
+      -0.1,
+      1.0
+     ]
+    },
+    {
+     "item": "aporee_57127_65374",
+     "seconds": [
+      2.0,
+      125.0
+     ],
+     "left_right_fixed_db": 3.5,
+     "drift_before_db": [
+      -5.1,
+      2.0
+     ],
+     "gain_db": [
+      -0.3,
+      2.6
+     ]
+    },
+    {
+     "item": "aporee_54710_62568",
+     "seconds": [
+      5.0,
+      301.0
+     ],
+     "left_right_fixed_db": -0.8,
+     "drift_before_db": [
+      -1.2,
+      7.1
+     ],
+     "gain_db": [
+      -4.5,
+      0.1
+     ]
+    },
+    {
+     "item": "aporee_54710_62568",
+     "seconds": [
+      5.0,
+      301.0
+     ],
+     "left_right_fixed_db": -0.8,
+     "drift_before_db": [
+      -1.2,
+      7.1
+     ],
+     "gain_db": [
+      -4.5,
+      0.1
+     ]
+    }
+   ],
+   "joins_at_s": [
+    104.8,
+    209.2,
+    299.2,
+    386.2,
+    289.8
+   ],
+   "spikes_softened": {
+    "frames_pct": 0.236,
+    "max_db": 4.0
+   },
+   "limiter_max_db": 4.6,
+   "name": "Dock of the Bay",
+   "seconds": 480,
+   "lufs": -23.01,
+   "peak_dbfs": -3.0,
+   "codec_snr_db": 23.6,
+   "clips": {
+    "creak": [
+     {
+      "item": "aporee_53018_60587",
+      "from": [
+       68.6,
+       72.2
+      ],
+      "s": 4.1,
+      "loudest_3s_lufs": -27.4
+     },
+     {
+      "item": "aporee_53018_60587",
+      "from": [
+       116.0,
+       119.4
+      ],
+      "s": 3.9,
+      "loudest_3s_lufs": -30.5
+     },
+     {
+      "item": "aporee_53018_60587",
+      "from": [
+       252.2,
+       256.4
+      ],
+      "s": 4.7,
+      "loudest_3s_lufs": -26.9
+     },
+     {
+      "item": "aporee_53018_60587",
+      "from": [
+       43.4,
+       47.0
+      ],
+      "s": 4.1,
+      "loudest_3s_lufs": -27.3
+     },
+     {
+      "item": "aporee_53018_60587",
+      "from": [
+       86.4,
+       90.2
+      ],
+      "s": 4.3,
+      "loudest_3s_lufs": -27.1
+     },
+     {
+      "item": "aporee_53018_60587",
+      "from": [
+       135.4,
+       139.2
+      ],
+      "s": 4.3,
+      "loudest_3s_lufs": -26.9
+     },
+     {
+      "item": "aporee_53018_60587",
+      "from": [
+       143.6,
+       147.2
+      ],
+      "s": 4.1,
+      "loudest_3s_lufs": -29.2
+     },
+     {
+      "item": "aporee_53018_60587",
+      "from": [
+       273.4,
+       277.2
+      ],
+      "s": 4.3,
+      "loudest_3s_lufs": -29.6
+     },
+     {
+      "item": "aporee_64136_73985",
+      "from": [
+       73.4,
+       74.9
+      ],
+      "s": 2.0,
+      "loudest_3s_lufs": -27.7
+     },
+     {
+      "item": "aporee_64136_73985",
+      "from": [
+       94.6,
+       96.3
+      ],
+      "s": 2.2,
+      "loudest_3s_lufs": -26.5
+     },
+     {
+      "item": "aporee_64136_73985",
+      "from": [
+       133.7,
+       135.9
+      ],
+      "s": 2.7,
+      "loudest_3s_lufs": -26.7
+     },
+     {
+      "item": "aporee_64136_73985",
+      "from": [
+       195.0,
+       197.7
+      ],
+      "s": 3.2,
+      "loudest_3s_lufs": -26.7
+     },
+     {
+      "item": "aporee_64136_73985",
+      "from": [
+       231.2,
+       233.5
+      ],
+      "s": 2.8,
+      "loudest_3s_lufs": -27.2
+     },
+     {
+      "item": "aporee_64136_73985",
+      "from": [
+       49.6,
+       51.5
+      ],
+      "s": 2.4,
+      "loudest_3s_lufs": -27.6
+     }
+    ],
+    "gull": [
+     {
+      "item": "aporee_60138_69074",
+      "from": [
+       34.6,
+       42.2
+      ],
+      "s": 9.6,
+      "loudest_3s_lufs": -30.1
+     },
+     {
+      "item": "aporee_60138_69074",
+      "from": [
+       76.4,
+       81.0
+      ],
+      "s": 6.6,
+      "loudest_3s_lufs": -29.2
+     },
+     {
+      "item": "aporee_60138_69074",
+      "from": [
+       84.6,
+       90.8
+      ],
+      "s": 8.2,
+      "loudest_3s_lufs": -27.7
+     },
+     {
+      "item": "aporee_60138_69074",
+      "from": [
+       110.2,
+       115.4
+      ],
+      "s": 7.2,
+      "loudest_3s_lufs": -27.3
+     },
+     {
+      "item": "aporee_60138_69074",
+      "from": [
+       116.6,
+       120.0
+      ],
+      "s": 5.4,
+      "loudest_3s_lufs": -29.4
+     },
+     {
+      "item": "aporee_60138_69074",
+      "from": [
+       167.8,
+       174.0
+      ],
+      "s": 8.2,
+      "loudest_3s_lufs": -29.0
+     },
+     {
+      "item": "aporee_60138_69074",
+      "from": [
+       192.6,
+       199.0
+      ],
+      "s": 8.4,
+      "loudest_3s_lufs": -27.6
+     },
+     {
+      "item": "aporee_54165_61920",
+      "from": [
+       70.4,
+       77.2
+      ],
+      "s": 8.8,
+      "loudest_3s_lufs": -27.7
+     },
+     {
+      "item": "aporee_54165_61920",
+      "from": [
+       154.0,
+       160.6
+      ],
+      "s": 8.6,
+      "loudest_3s_lufs": -27.8
+     }
+    ]
+   },
+   "bytes": 13367975
+  }
+ }
+}
